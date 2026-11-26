@@ -1,0 +1,47 @@
+REGISTRO DE TRABAJOS Y PORTES — PAQUETE COMPLETO PARA GITHUB PAGES
+
+ESTE ZIP ES PARA EL REPOSITORIO:
+https://github.com/Toledo-Studio/Mi-jornada-
+
+CONTENIDO
+- index.html: aplicación completa. Incluye la medida Jornada Festiva.
+- manifest.webmanifest: configuración de instalación PWA.
+- sw.js: Service Worker.
+- icons/icon-192.png y icons/icon-512.png: iconos de la aplicación.
+- .nojekyll: evita el procesamiento Jekyll de GitHub Pages.
+
+IMPORTANTE: SUBIR LOS ARCHIVOS EN LA RAÍZ DEL REPOSITORIO
+No subas la carpeta contenedora "Mi-jornada-PWA-completo".
+Descomprime el ZIP y sube el CONTENIDO de esa carpeta a la raíz del repositorio.
+La estructura en GitHub debe ser exactamente:
+
+Mi-jornada-/
+  index.html
+  manifest.webmanifest
+  sw.js
+  .nojekyll
+  icons/
+    icon-192.png
+    icon-512.png
+
+CONFIGURAR GITHUB PAGES
+En GitHub abre Settings > Pages.
+En Build and deployment selecciona:
+- Source: Deploy from a branch
+- Branch: main
+- Folder: /(root)
+Pulsa Save y espera a que termine el despliegue en Actions / Deployments.
+
+URL PUBLICADA
+https://toledo-studio.github.io/Mi-jornada-/
+
+SI SIGUE APARECIENDO 404
+Un ZIP correcto no puede corregir por sí solo una configuración Pages que publique otra rama/carpeta.
+Comprueba Settings > Pages y confirma main + /(root). GitHub requiere index.html en la raíz de la carpeta elegida para publicar.
+Documentación oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites
+
+NOTAS DE DATOS
+- Los datos se guardan en el almacenamiento local del navegador del transportista.
+- No se sincronizan entre dispositivos.
+- Usa la función de copia de seguridad periódicamente.
+- Tailwind CSS y SheetJS se cargan desde CDN, por lo que esas funciones externas requieren conexión a Internet.
